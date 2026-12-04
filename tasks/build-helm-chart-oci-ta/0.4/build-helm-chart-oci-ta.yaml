@@ -133,7 +133,7 @@ spec:
           cpu: 50m
           memory: 64Mi
     - name: package-and-push
-      image: quay.io/konflux-ci/tools@sha256:043e483e90861b5c1e70bc23fe6c769403ec8b3c5d7d14f3729601c07b5214f9
+      image: quay.io/konflux-ci/tools@sha256:339a92226c0af2241491565dada882a418148be8121da67e8099181aa6958b27
       workingDir: /var/workdir
       env:
         - name: IMAGE
