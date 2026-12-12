@@ -198,7 +198,7 @@ spec:
         - name: workspace
         steps:
         - name: yaml-lint
-          image: registry.access.redhat.com/ubi9/python-39:latest@sha256:62da6fddec9222e96e68caf354ac2af30dbad74e012f3da9fb782df604d583ad
+          image: registry.access.redhat.com/ubi9/python-39:latest@sha256:dde6fefffb5437a4533546b47470e74d3238abcf1bf750de4ee6ab6982874c1e
           workingDir: $(workspaces.workspace.path)/source
           script: |
             python3 -m pip install pipenv
@@ -221,7 +221,7 @@ spec:
           env:
           - name: WORKSPACE_BASIC_AUTH_DIRECTORY_PATH
             value: $(workspaces.basic-auth.path)
-          image: registry.access.redhat.com/ubi9/python-39:latest@sha256:62da6fddec9222e96e68caf354ac2af30dbad74e012f3da9fb782df604d583ad
+          image: registry.access.redhat.com/ubi9/python-39:latest@sha256:dde6fefffb5437a4533546b47470e74d3238abcf1bf750de4ee6ab6982874c1e
           workingDir: $(workspaces.workspace.path)/source
           script: |
             #!/bin/bash -ex
