@@ -136,7 +136,7 @@ spec:
         - name: name
           value: init
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.4@sha256:2f9031d2eba9fb3d7029bb5f30d0e2c0d3f5073dd17ac6a852b0494440ed9b5a
+          value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.4@sha256:1037ff844838aacfde4095cee1d1c87ebe77509d921e29d655503dd31e8945e1
         - name: kind
           value: task
         resolver: bundles
@@ -153,7 +153,7 @@ spec:
         - name: name
           value: git-clone
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-git-clone:0.2.7@sha256:feb2e908fb2d38a9561d11cea0c559dfe4c01ad646785b0b6636a39659124cd0
+          value: quay.io/konflux-ci/tekton-catalog/task-git-clone:0.2.7@sha256:cc229a4847578d04f6a01e2081807202f2f440318c983d4660d0c290a938cfea
         - name: kind
           value: task
         resolver: bundles
@@ -175,7 +175,7 @@ spec:
         - name: name
           value: prefetch-dependencies
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies:0.12.2@sha256:d2d8724a68d52b8d5d2a557981aab7d48618286202869c42dcecfc1d598c570c
+          value: quay.io/konflux-ci/tekton-catalog/task-prefetch-dependencies:0.13.0@sha256:70ee08adf863379f28599895697b709194231d81b26ec0050c710969162260e7
         - name: kind
           value: task
         resolver: bundles
@@ -290,7 +290,7 @@ spec:
         - name: name
           value: buildah
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-buildah:0.16.3@sha256:cb3f04d5765568e11a948cc1fdefb94c40c1977f877592fb5d7dfe754e484847
+          value: quay.io/konflux-ci/tekton-catalog/task-buildah:0.17.0@sha256:f988a8d848f45b99a23f8126b71e03b22900823b67792c372f2fe7ee988e005b
         - name: kind
           value: task
         resolver: bundles
@@ -310,7 +310,7 @@ spec:
         - name: name
           value: source-build
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-source-build:0.4.1@sha256:dd89dab4811b3b31bda01fabf401ec67f541fb2b5d82b94973a87edbb94b684f
+          value: quay.io/konflux-ci/tekton-catalog/task-source-build:0.5.0@sha256:46b2243d87dc027d50721785dcc51babbe74c054e1d58f35f0fa141377d40eaa
         - name: kind
           value: task
         resolver: bundles
