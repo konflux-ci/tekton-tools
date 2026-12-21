@@ -50,7 +50,7 @@ spec:
         optional: true
   steps:
     - name: rpms-signature-scan
-      image: quay.io/konflux-ci/tools@sha256:f46dd666ca754379fcd97bf044b3fe4839c0ffc375428fc1c289d2acd81025b8
+      image: quay.io/konflux-ci/tools@sha256:1815a05aa41ba55343cc00c879af6e5ccead04c23c7c8712361fb6f19bdfabd0
       computeResources:
         limits:
           memory: 256Mi
